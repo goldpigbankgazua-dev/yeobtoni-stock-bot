@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30 05:20:03",
+  "fetched_at": "2026-11-30 05:25:03",
   "count": 5,
   "quotes": [
     {
@@ -64,9 +64,9 @@
       "symbol": "GC=F",
       "exchange": "COMEX",
       "price": 3668.5,
-      "previous": 3564.6,
-      "change": 103.9,
-      "change_pct": 2.91,
+      "previous": 3668.5,
+      "change": 0.0,
+      "change_pct": 0.0,
       "state": "REGULAR",
       "market_ts": 1795808698,
       "source": "yahoo (via CF Worker)",
