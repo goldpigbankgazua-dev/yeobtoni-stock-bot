@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01 07:30:03",
+  "fetched_at": "2026-12-01 07:35:03",
   "count": 5,
   "quotes": [
     {
@@ -35,12 +35,12 @@
       "name": "달러 지수",
       "symbol": "DX-Y.NYB",
       "exchange": "ICE",
-      "price": 104.45,
+      "price": 104.43,
       "previous": 104.01,
-      "change": 0.43,
-      "change_pct": 0.42,
+      "change": 0.42,
+      "change_pct": 0.4,
       "state": "REGULAR",
-      "market_ts": 1796077198,
+      "market_ts": 1796077496,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
