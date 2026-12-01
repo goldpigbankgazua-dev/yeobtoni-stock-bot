@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01 23:00:04",
+  "fetched_at": "2026-12-01 23:05:03",
   "count": 5,
   "quotes": [
     {
@@ -7,12 +7,12 @@
       "name": "나스닥 100 선물",
       "symbol": "NQ=F",
       "exchange": "CME",
-      "price": 27258.0,
+      "price": 27237.75,
       "previous": 27100.5,
-      "change": 157.5,
-      "change_pct": 0.58,
+      "change": 137.25,
+      "change_pct": 0.51,
       "state": "REGULAR",
-      "market_ts": 1796133001,
+      "market_ts": 1796133289,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -21,12 +21,12 @@
       "name": "S&P 500 선물",
       "symbol": "ES=F",
       "exchange": "CME",
-      "price": 7388.0,
+      "price": 7386.25,
       "previous": 7351.0,
-      "change": 37.0,
-      "change_pct": 0.5,
+      "change": 35.25,
+      "change_pct": 0.48,
       "state": "REGULAR",
-      "market_ts": 1796133000,
+      "market_ts": 1796133301,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -38,9 +38,9 @@
       "price": 104.38,
       "previous": 104.39,
       "change": -0.01,
-      "change_pct": -0.01,
+      "change_pct": -0.0,
       "state": "REGULAR",
-      "market_ts": 1796133001,
+      "market_ts": 1796133297,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -49,12 +49,12 @@
       "name": "원/달러 환율",
       "symbol": "KRW=X",
       "exchange": "FX",
-      "price": 1327.78,
+      "price": 1327.51,
       "previous": 1325.41,
-      "change": 2.37,
-      "change_pct": 0.18,
+      "change": 2.1,
+      "change_pct": 0.16,
       "state": "REGULAR",
-      "market_ts": 1796133597,
+      "market_ts": 1796133898,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -68,7 +68,7 @@
       "change": 7.7,
       "change_pct": 0.21,
       "state": "REGULAR",
-      "market_ts": 1796133002,
+      "market_ts": 1796133295,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     }
