@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01 14:10:03",
+  "fetched_at": "2026-12-01 14:15:04",
   "count": 5,
   "quotes": [
     {
@@ -21,12 +21,12 @@
       "name": "S&P 500 선물",
       "symbol": "ES=F",
       "exchange": "CME",
-      "price": 7364.0,
+      "price": 7364.25,
       "previous": 7351.0,
-      "change": 13.0,
+      "change": 13.25,
       "change_pct": 0.18,
       "state": "REGULAR",
-      "market_ts": 1796101190,
+      "market_ts": 1796101199,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -40,7 +40,7 @@
       "change": -0.01,
       "change_pct": -0.01,
       "state": "REGULAR",
-      "market_ts": 1796101201,
+      "market_ts": 1796101502,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -49,12 +49,12 @@
       "name": "원/달러 환율",
       "symbol": "KRW=X",
       "exchange": "FX",
-      "price": 1324.88,
+      "price": 1325.28,
       "previous": 1325.41,
-      "change": -0.53,
-      "change_pct": -0.04,
+      "change": -0.13,
+      "change_pct": -0.01,
       "state": "REGULAR",
-      "market_ts": 1796101796,
+      "market_ts": 1796102090,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -63,12 +63,12 @@
       "name": "금 선물",
       "symbol": "GC=F",
       "exchange": "COMEX",
-      "price": 3667.0,
+      "price": 3663.8,
       "previous": 3665.8,
-      "change": 1.2,
-      "change_pct": 0.03,
+      "change": -2.0,
+      "change_pct": -0.05,
       "state": "REGULAR",
-      "market_ts": 1796101203,
+      "market_ts": 1796101499,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     }
