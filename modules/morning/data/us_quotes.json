@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02 07:30:03",
+  "fetched_at": "2026-12-02 07:35:03",
   "count": 5,
   "quotes": [
     {
@@ -40,7 +40,7 @@
       "change": 0.34,
       "change_pct": 0.33,
       "state": "REGULAR",
-      "market_ts": 1796163601,
+      "market_ts": 1796163893,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -49,12 +49,12 @@
       "name": "원/달러 환율",
       "symbol": "KRW=X",
       "exchange": "FX",
-      "price": 1327.88,
+      "price": 1327.3,
       "previous": 1325.41,
-      "change": 2.47,
-      "change_pct": 0.19,
+      "change": 1.89,
+      "change_pct": 0.14,
       "state": "REGULAR",
-      "market_ts": 1796164201,
+      "market_ts": 1796164501,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
