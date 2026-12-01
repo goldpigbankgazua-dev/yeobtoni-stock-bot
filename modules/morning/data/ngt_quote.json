@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-01 22:10:02",
+  "fetched_at": "2026-12-01 22:15:02",
   "name": "코스피200 야간선물",
   "symbol": "K2I1!",
   "exchange": "KRX Night",
-  "price": 830.15,
-  "change": 9.649999999999977,
-  "change_pct": 1.1761121267519776,
+  "price": 829.4,
+  "change": 8.899999999999977,
+  "change_pct": 1.0847044485070052,
   "market_status": "open",
   "source": "jusikbot.com/api/quotes"
 }
