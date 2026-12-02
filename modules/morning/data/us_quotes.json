@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02 21:35:02",
+  "fetched_at": "2026-12-02 21:40:03",
   "count": 5,
   "quotes": [
     {
@@ -7,12 +7,12 @@
       "name": "나스닥 100 선물",
       "symbol": "NQ=F",
       "exchange": "CME",
-      "price": 27416.25,
+      "price": 27402.75,
       "previous": 27563.25,
-      "change": -147.0,
-      "change_pct": -0.53,
+      "change": -160.5,
+      "change_pct": -0.58,
       "state": "REGULAR",
-      "market_ts": 1796214296,
+      "market_ts": 1796214594,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -21,12 +21,12 @@
       "name": "S&P 500 선물",
       "symbol": "ES=F",
       "exchange": "CME",
-      "price": 7419.75,
+      "price": 7417.5,
       "previous": 7415.25,
-      "change": 4.5,
-      "change_pct": 0.06,
+      "change": 2.25,
+      "change_pct": 0.03,
       "state": "REGULAR",
-      "market_ts": 1796214301,
+      "market_ts": 1796214595,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -40,7 +40,7 @@
       "change": 0.02,
       "change_pct": 0.02,
       "state": "REGULAR",
-      "market_ts": 1796214299,
+      "market_ts": 1796214600,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -63,12 +63,12 @@
       "name": "금 선물",
       "symbol": "GC=F",
       "exchange": "COMEX",
-      "price": 3665.3,
+      "price": 3663.9,
       "previous": 3627.7,
-      "change": 37.6,
-      "change_pct": 1.04,
+      "change": 36.2,
+      "change_pct": 1.0,
       "state": "REGULAR",
-      "market_ts": 1796214288,
+      "market_ts": 1796214599,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     }
