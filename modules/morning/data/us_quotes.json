@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02 18:50:03",
+  "fetched_at": "2026-12-02 18:55:03",
   "count": 5,
   "quotes": [
     {
@@ -7,12 +7,12 @@
       "name": "나스닥 100 선물",
       "symbol": "NQ=F",
       "exchange": "CME",
-      "price": 27289.5,
+      "price": 27278.75,
       "previous": 27563.25,
-      "change": -273.75,
-      "change_pct": -0.99,
+      "change": -284.5,
+      "change_pct": -1.03,
       "state": "REGULAR",
-      "market_ts": 1796204400,
+      "market_ts": 1796204700,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -21,12 +21,12 @@
       "name": "S&P 500 선물",
       "symbol": "ES=F",
       "exchange": "CME",
-      "price": 7395.5,
+      "price": 7394.25,
       "previous": 7415.25,
-      "change": -19.75,
-      "change_pct": -0.27,
+      "change": -21.0,
+      "change_pct": -0.28,
       "state": "REGULAR",
-      "market_ts": 1796204397,
+      "market_ts": 1796204701,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -35,12 +35,12 @@
       "name": "달러 지수",
       "symbol": "DX-Y.NYB",
       "exchange": "ICE",
-      "price": 104.75,
+      "price": 104.71,
       "previous": 104.72,
-      "change": 0.03,
-      "change_pct": 0.02,
+      "change": -0.01,
+      "change_pct": -0.01,
       "state": "REGULAR",
-      "market_ts": 1796204398,
+      "market_ts": 1796204695,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -68,7 +68,7 @@
       "change": 22.1,
       "change_pct": 0.61,
       "state": "REGULAR",
-      "market_ts": 1796204400,
+      "market_ts": 1796204701,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     }
