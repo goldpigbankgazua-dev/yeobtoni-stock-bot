@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04 07:20:03",
+  "fetched_at": "2026-12-04 07:25:04",
   "count": 5,
   "quotes": [
     {
@@ -37,10 +37,10 @@
       "exchange": "ICE",
       "price": 105.07,
       "previous": 104.84,
-      "change": 0.23,
-      "change_pct": 0.22,
+      "change": 0.24,
+      "change_pct": 0.23,
       "state": "REGULAR",
-      "market_ts": 1796335800,
+      "market_ts": 1796336100,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
