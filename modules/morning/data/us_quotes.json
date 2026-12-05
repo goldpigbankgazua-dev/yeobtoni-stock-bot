@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05 14:30:04",
+  "fetched_at": "2026-12-05 14:35:04",
   "count": 5,
   "quotes": [
     {
@@ -7,10 +7,10 @@
       "name": "나스닥 100 선물",
       "symbol": "NQ=F",
       "exchange": "CME",
-      "price": 26925.0,
+      "price": 26937.75,
       "previous": 27656.5,
-      "change": -731.5,
-      "change_pct": -2.64,
+      "change": -718.75,
+      "change_pct": -2.6,
       "state": "REGULAR",
       "market_ts": 1796421599,
       "source": "yahoo (via CF Worker)",
