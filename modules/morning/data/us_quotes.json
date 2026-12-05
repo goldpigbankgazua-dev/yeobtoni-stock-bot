@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05 13:20:03",
+  "fetched_at": "2026-12-05 13:25:03",
   "count": 5,
   "quotes": [
     {
@@ -36,11 +36,11 @@
       "symbol": "DX-Y.NYB",
       "exchange": "ICE",
       "price": 104.9,
-      "previous": 105.04,
-      "change": -0.14,
-      "change_pct": -0.13,
+      "previous": 104.9,
+      "change": 0.0,
+      "change_pct": 0.0,
       "state": "REGULAR",
-      "market_ts": 1796360340,
+      "market_ts": 1796421599,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
