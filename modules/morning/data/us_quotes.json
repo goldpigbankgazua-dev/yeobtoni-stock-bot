@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 08:10:03",
+  "fetched_at": "2026-12-07 08:15:02",
   "count": 5,
   "quotes": [
     {
@@ -12,7 +12,7 @@
       "change": 0.0,
       "change_pct": 0.0,
       "state": "REGULAR",
-      "market_ts": 1796598001,
+      "market_ts": 1796598291,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -26,7 +26,7 @@
       "change": 0.0,
       "change_pct": 0.0,
       "state": "REGULAR",
-      "market_ts": 1796598001,
+      "market_ts": 1796598296,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -40,7 +40,7 @@
       "change": 0.07,
       "change_pct": 0.07,
       "state": "REGULAR",
-      "market_ts": 1796598000,
+      "market_ts": 1796598298,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -68,7 +68,7 @@
       "change": 0.0,
       "change_pct": 0.0,
       "state": "REGULAR",
-      "market_ts": 1796598001,
+      "market_ts": 1796598288,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     }
