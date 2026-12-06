@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06 23:55:03",
+  "fetched_at": "2026-12-07 00:00:02",
   "count": 5,
   "quotes": [
     {
@@ -54,7 +54,7 @@
       "change": 0.56,
       "change_pct": 0.04,
       "state": "REGULAR",
-      "market_ts": 1796568472,
+      "market_ts": 1796569163,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
