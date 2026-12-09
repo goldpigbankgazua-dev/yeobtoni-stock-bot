@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 08:05:04",
+  "fetched_at": "2026-12-10 08:10:02",
   "count": 5,
   "quotes": [
     {
@@ -37,10 +37,10 @@
       "exchange": "ICE",
       "price": 104.58,
       "previous": 104.74,
-      "change": -0.16,
+      "change": -0.17,
       "change_pct": -0.16,
       "state": "REGULAR",
-      "market_ts": 1796856899,
+      "market_ts": 1796857192,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -49,12 +49,12 @@
       "name": "원/달러 환율",
       "symbol": "KRW=X",
       "exchange": "FX",
-      "price": 1317.65,
+      "price": 1317.66,
       "previous": 1318.11,
-      "change": -0.46,
+      "change": -0.45,
       "change_pct": -0.03,
       "state": "REGULAR",
-      "market_ts": 1796857501,
+      "market_ts": 1796857801,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -63,12 +63,12 @@
       "name": "금 선물",
       "symbol": "GC=F",
       "exchange": "COMEX",
-      "price": 3858.8,
+      "price": 3862.8,
       "previous": 3801.8,
-      "change": 57.0,
-      "change_pct": 1.5,
+      "change": 61.0,
+      "change_pct": 1.6,
       "state": "REGULAR",
-      "market_ts": 1796853599,
+      "market_ts": 1796857201,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     }
