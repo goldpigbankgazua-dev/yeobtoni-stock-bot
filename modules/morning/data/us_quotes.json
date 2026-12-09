@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10 07:20:04",
+  "fetched_at": "2026-12-10 07:25:03",
   "count": 5,
   "quotes": [
     {
@@ -35,12 +35,12 @@
       "name": "달러 지수",
       "symbol": "DX-Y.NYB",
       "exchange": "ICE",
-      "price": 104.58,
+      "price": 104.59,
       "previous": 104.74,
-      "change": -0.16,
-      "change_pct": -0.15,
+      "change": -0.15,
+      "change_pct": -0.14,
       "state": "REGULAR",
-      "market_ts": 1796854201,
+      "market_ts": 1796854491,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
@@ -49,12 +49,12 @@
       "name": "원/달러 환율",
       "symbol": "KRW=X",
       "exchange": "FX",
-      "price": 1318.01,
+      "price": 1317.84,
       "previous": 1318.11,
-      "change": -0.1,
-      "change_pct": -0.01,
+      "change": -0.27,
+      "change_pct": -0.02,
       "state": "REGULAR",
-      "market_ts": 1796854791,
+      "market_ts": 1796855088,
       "source": "yahoo (via CF Worker)",
       "delayed": true
     },
